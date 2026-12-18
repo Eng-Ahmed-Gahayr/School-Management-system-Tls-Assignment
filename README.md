@@ -2,7 +2,7 @@
 
 Hands-on Express.js backend exercises built at **Telesom Academy** (Hargeisa) to support education-focused web applications—covering routing, middleware, static assets, request validation, and centralized error handling.
 
-## Relevance to Education (Xalkadoon Hackathon)
+## Relevance to Education ()
 - Demonstrates clean API structure and validation patterns applicable to school portals, student registration, and class/staff workflows.
 - Pairs with our React **School Management System** work (`School-Management-system-Tls-Assignment`).
 
